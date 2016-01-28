@@ -1,3 +1,5 @@
+Fotobaskı projesi için öncelikle bakılması gereken platform socialprintstudio.com adresidir. Bizim süreçlerimizin benzerini işletmektedir. Bizim socialprintstudio'dan ekstra yaptığımız bir iş bayilerimize siparişleri aktarıyor olmamızdır. Bunun sebebi ise FujiFilm firmasının kendisi yerine bayilerine önem ve öncelik tanımasından kaynaklıdır. 
+
 FotoBaskı projesinde 4 çeşit arkaplanı kullanacak kullanıcı tipi bulunacaktır. Bunlar harici kullanıcı tipi müşterilerdir. Müşteriler ise hem mobil hem web üzerinden kullanımlarını yapabilecektir. 
 
 [Bayi Kullanıcı](https://github.com/ecuci/fotobaski-api/wiki/Bayi-Kullan%C4%B1c%C4%B1)
@@ -6,4 +8,17 @@ FotoBaskı projesinde 4 çeşit arkaplanı kullanacak kullanıcı tipi bulunacak
 
 [FujiFilm Admin](https://github.com/ecuci/fotobaski-api/wiki/FujiFilm-Admin)
 
-[FujiFilm Kullanıcı](https://github.com/ecuci/fotobaski-api/wiki/FujiFilm-Kullanici)
+[FujiFilm Kullanıcı](https://github.com/ecuci/fotobaski-api/wiki/FujiFilm-User)
+
+# Sipariş Süreçleri
+1. Kargo ile Teslimat
+* En uygun basılacak bayiyi sistem belirlenen algoritmaya göre atama yapacak.
+
+2. Bayiden Teslimat
+* Seçilen bayiye sipariş gönderilecek. (Bayiye ekstra SMS(İletimerkezi) ve Eposta(Mandril) yoluyla bilgilendirme geçilecektir.)
+
+# En Uygun Bayiyi Bulma Algoritması
+Müşterinin sipariş verirken seçmiş olduğu ilçede bayi var mı?
+* Evet Var. O zaman sıradaki ilçede bulunan bayiye siparişi ata. (Sipariş tarihi bazında en eskide fotoğraf basmış olan bayi.)
+* Hayır Yok. İlçenin bağlı olduğu ildeki sıradaki bayiye siparişi ata.
+* Eğer ilçenin bağlı olduğu ilde bir bayi yoksa o zaman merkeze gönder.

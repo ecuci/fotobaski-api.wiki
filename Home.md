@@ -31,3 +31,18 @@ Müşterinin sipariş verirken seçmiş olduğu ilçede bayi var mı?
 * Evet Var. O zaman sıradaki ilçede bulunan bayiye siparişi ata. (Sipariş tarihi bazında en eskide fotoğraf basmış olan bayi.)
 * Hayır Yok. İlçenin bağlı olduğu ildeki sıradaki bayiye siparişi ata.
 * Eğer ilçenin bağlı olduğu ilde bir bayi yoksa o zaman merkeze gönder.
+
+# Ürün İsimlendirme Standardı
+* Ürün tipi 4mm çerçeveli seçilmişse resim adı sonuna özel bir tag ekle "Ör: CV"
+* Mat veya Parlak ise resim adı sonuna MT veya PR koy.
+* Tüm dosyaları hem indirebilir şekilde hem de .zip'li halde hazırla.
+
+#Sipariş Süreçleri
+1. Kargo İle Teslimat
+a. Basım Bekliyor
+b. Basımda
+c. Kargolandı (Bu aşamada Müşteriye E-posta gönderimi yapılacak.)
+2. Bayi İle Teslimat
+a. Basım Bekliyor
+b. Basımda
+c. Müşteri Teslim Bekliyor (Bu aşamada Müşteriye E-posta gönderimi yapılacak.)

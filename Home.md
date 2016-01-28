@@ -54,3 +54,5 @@ a. Basım Bekliyor
 b. Basımda
 
 c. Müşteri Teslim Bekliyor (Bu aşamada Müşteriye E-posta gönderimi yapılacak.)
+
+d. Müşteri Teslim Aldı

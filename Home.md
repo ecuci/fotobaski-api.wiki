@@ -2,6 +2,13 @@
 
 Fotobaskı projesi için öncelikle bakılması gereken platform socialprintstudio.com adresidir. Bizim süreçlerimizin benzerini işletmektedir. Bizim socialprintstudio'dan ekstra yaptığımız bir iş bayilerimize siparişleri aktarıyor olmamızdır. Bunun sebebi ise FujiFilm firmasının kendisi yerine bayilerine önem ve öncelik tanımasından kaynaklıdır. 
 
+### Kullanılacak Teknolojiler Arasında
+1. DigitalOcean
+2. Parse For Push Notification
+3. Mandrill E-mail Gönderimi
+4. Amazon S3 Cloud File Storage
+5. İletiMerkezi SMS gönderimi
+
 FotoBaskı projesinde 4 çeşit arkaplanı kullanacak kullanıcı tipi bulunacaktır. Bunlar harici kullanıcı tipi müşterilerdir. Müşteriler ise hem mobil hem web üzerinden kullanımlarını yapabilecektir. 
 
 [Bayi Kullanıcı](https://github.com/ecuci/fotobaski-api/wiki/Bayi-Kullan%C4%B1c%C4%B1)

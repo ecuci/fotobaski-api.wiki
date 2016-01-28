@@ -1,3 +1,5 @@
+# FotoBaskı Hakkında Kısa Kısa
+
 Fotobaskı projesi için öncelikle bakılması gereken platform socialprintstudio.com adresidir. Bizim süreçlerimizin benzerini işletmektedir. Bizim socialprintstudio'dan ekstra yaptığımız bir iş bayilerimize siparişleri aktarıyor olmamızdır. Bunun sebebi ise FujiFilm firmasının kendisi yerine bayilerine önem ve öncelik tanımasından kaynaklıdır. 
 
 FotoBaskı projesinde 4 çeşit arkaplanı kullanacak kullanıcı tipi bulunacaktır. Bunlar harici kullanıcı tipi müşterilerdir. Müşteriler ise hem mobil hem web üzerinden kullanımlarını yapabilecektir. 

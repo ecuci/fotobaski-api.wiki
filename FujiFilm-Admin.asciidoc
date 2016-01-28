@@ -1,3 +1,15 @@
 Welcome to the fotobaski-api wiki!
 
-[ ] Tüm kullanıcıları ekleme, düzenleme ve silme yeteneği. Şifresi sıfırlanan kullanıcılara kayıtlı oldukları mail ile bilgilendirme.
+*Yönetim kelimesi geçilen yerlerde CRUD operasyonları istenmektedir. Her bir süreci yazarken ekleme, silme, düzenleme ve listeleme diye yazılmaması için.
+
+[ ] Tüm kullanıcılar için yönetim(Bayi Yönetim, Bayi Kullanıcı, FujiFilm Kullanıcı ve FujiFilm Admin). Şifresi sıfırlanan kullanıcılara kayıtlı oldukları mail ile bilgilendirme.
+[ ] Ürün yönetimi.
+[ ] Tüm satışları görüntüleme. Bayilere ve satış bilgilerine göre filtreleme
+[ ] Statik sayfa yönetimi
+[ ] Bayilerin ürün yeteneklerini düzenleme.
+[ ] Login
+[ ] Newsletter Listeleme ve CSV olarak exportlama.
+[ ] Üye listeleme ve belirli kriterlere göre filtreleme.
+[ ] Promosyon Yönetimi (Kuryem ile aynı %, TL ve Ücretsiz yapma.)
+[ ] Push Notification Gönderimi (Belirli text'i kullanıcılara gönderme. *Parse.)
+[ ] Sabit ayarların update edilebilmesi. (Sabit Kargo Ücreti ve Bayiden Teslim Alma Metni)

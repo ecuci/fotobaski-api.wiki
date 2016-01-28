@@ -47,6 +47,7 @@ b. Basımda
 c. Kargolandı (Bu aşamada Müşteriye E-posta gönderimi yapılacak.)
 
 2. Bayi İle Teslimat
+
 a. Basım Bekliyor
 
 b. Basımda

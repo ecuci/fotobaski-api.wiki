@@ -2,7 +2,7 @@ Welcome to the fotobaski-api wiki!
 
 *Yönetim kelimesi geçilen yerlerde CRUD operasyonları istenmektedir. Her bir süreci yazarken ekleme, silme, düzenleme ve listeleme diye yazılmaması için.
 
-[ ] Tüm kullanıcılar için yönetim(Bayi Yönetim, Bayi Kullanıcı, FujiFilm Kullanıcı ve FujiFilm Admin). Şifresi sıfırlanan kullanıcılara kayıtlı oldukları mail ile bilgilendirme.<br/>
+[ ] Tüm kullanıcılar için yönetim(Bayi Yönetim, Bayi Kullanıcı, FujiFilm Kullanıcı ve FujiFilm Admin). Şifresi sıfırlanan kullanıcılara kayıtlı oldukları mail ile bilgilendirme.
 [ ] Ürün yönetimi.
 [ ] Tüm satışları görüntüleme. Bayilere ve satış bilgilerine göre filtreleme
 [ ] Statik sayfa yönetimi

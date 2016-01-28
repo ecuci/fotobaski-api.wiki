@@ -8,6 +8,7 @@ Fotobaskı projesi için öncelikle bakılması gereken platform socialprintstud
 3. Mandrill E-mail Gönderimi
 4. Amazon S3 Cloud File Storage
 5. İletiMerkezi SMS gönderimi
+6. MasterPass
 
 FotoBaskı projesinde 4 çeşit arkaplanı kullanacak kullanıcı tipi bulunacaktır. Bunlar harici kullanıcı tipi müşterilerdir. Müşteriler ise hem mobil hem web üzerinden kullanımlarını yapabilecektir. 
 

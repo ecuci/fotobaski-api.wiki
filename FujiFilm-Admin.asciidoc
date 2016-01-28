@@ -1,4 +1,4 @@
-# FujiFilm Admin Kullanıcısı
+# FujiFilm Admin Fonksiyonları
 
 FujiFilm Admin kullanıcısı tüm kullanıcıların en üstündeki kullanıcı olarak nitelendirebiliriz. Tüm siparişleri görme, sisteme müdahale etme, ürün ekleme vs. gibi tüm işlemleri yapabilecektir.
 

@@ -1,6 +1,6 @@
 Bayi Admin kullanıcısı bayinin kullanıcısı dışında ürünlere yetkilendirme verme ve kendisine ait birden fazla mağaza varsa bu mağazalara ait siparişleri listeleme gibi özelliklere sahip olacak.
 
-[ ] Bayi kullanıcısının tüm yetkilerine sahip olma. (PS: Sipariş listesi buradada müşteri bilgileri E... D... şeklindedir. Bknz: )
+[ ] Bayi kullanıcısının tüm yetkilerine sahip olma. (PS: Sipariş listesi buradada müşteri bilgileri E... D... şeklindedir. Bknz: [Bayi Kullanıcı](https://github.com/ecuci/fotobaski-api/wiki/Bayi-Kullan%C4%B1c%C4%B1))
 
 [ ] Bayi kullanıcı yönetimi. Şifre sıfırlama ve bunun bayi kullanıcısının kayıtlı olduğu e-postasına bilgilendirme yapılması.
 

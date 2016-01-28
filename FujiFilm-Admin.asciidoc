@@ -1,3 +1,5 @@
+# FujiFilm Admin Kullanıcısı
+
 FujiFilm Admin kullanıcısı tüm kullanıcıların en üstündeki kullanıcı olarak nitelendirebiliriz. Tüm siparişleri görme, sisteme müdahale etme, ürün ekleme vs. gibi tüm işlemleri yapabilecektir.
 
 *Yönetim kelimesi geçilen yerlerde CRUD operasyonları istenmektedir. Her bir süreci yazarken ekleme, silme, düzenleme ve listeleme diye yazılmaması için.

@@ -12,10 +12,10 @@ Fotobaskı projesi için öncelikle bakılması gereken platform socialprintstud
 
 FotoBaskı projesinde 4 çeşit arkaplanı kullanacak kullanıcı tipi bulunacaktır. Bunlar harici kullanıcı tipi müşterilerdir. Müşteriler ise hem mobil hem web üzerinden kullanımlarını yapabilecektir. 
 
-[FujiFilm Admin](https://github.com/ecuci/fotobaski-api/wiki/FujiFilm-Admin)
-[FujiFilm Normal](https://github.com/ecuci/fotobaski-api/wiki/FujiFilm-User)
-[Bayi Admin](https://github.com/ecuci/fotobaski-api/wiki/Bayi-Admin)
-[Bayi Normal](https://github.com/ecuci/fotobaski-api/wiki/Bayi-Kullan%C4%B1c%C4%B1)
+* [FujiFilm Admin](https://github.com/ecuci/fotobaski-api/wiki/FujiFilm-Admin)
+* [FujiFilm Normal](https://github.com/ecuci/fotobaski-api/wiki/FujiFilm-User)
+* [Bayi Admin](https://github.com/ecuci/fotobaski-api/wiki/Bayi-Admin)
+* [Bayi Normal](https://github.com/ecuci/fotobaski-api/wiki/Bayi-Kullan%C4%B1c%C4%B1)
 
 
 # Sipariş Süreçleri

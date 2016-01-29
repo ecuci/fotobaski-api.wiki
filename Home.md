@@ -40,19 +40,14 @@ Müşterinin sipariş verirken seçmiş olduğu ilçede bayi var mı?
 
 #Sipariş Süreçleri
 1. Kargo İle Teslimat
-
-a. Basım Bekliyor
-
-b. Basımda
-
-c. Kargolandı (Bu aşamada Müşteriye E-posta gönderimi yapılacak.)
+a. Taslak
+b. Basım Bekliyor
+c. Basımda
+d. Kargolandı (Bu aşamada Müşteriye E-posta gönderimi yapılacak.)
 
 2. Bayi İle Teslimat
-
-a. Basım Bekliyor
-
-b. Basımda
-
-c. Müşteri Teslim Bekliyor (Bu aşamada Müşteriye E-posta gönderimi yapılacak.)
-
-d. Müşteri Teslim Aldı
+a. Taslak
+b. Basım Bekliyor
+c. Basımda
+d. Müşteri Teslim Bekliyor (Bu aşamada Müşteriye E-posta gönderimi yapılacak.)
+e. Müşteri Teslim Aldı

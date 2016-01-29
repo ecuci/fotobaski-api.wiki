@@ -12,13 +12,11 @@ Fotobaskı projesi için öncelikle bakılması gereken platform socialprintstud
 
 FotoBaskı projesinde 4 çeşit arkaplanı kullanacak kullanıcı tipi bulunacaktır. Bunlar harici kullanıcı tipi müşterilerdir. Müşteriler ise hem mobil hem web üzerinden kullanımlarını yapabilecektir. 
 
-[Bayi Kullanıcı](https://github.com/ecuci/fotobaski-api/wiki/Bayi-Kullan%C4%B1c%C4%B1)
-
-[Bayi Admin](https://github.com/ecuci/fotobaski-api/wiki/Bayi-Admin)
-
 [FujiFilm Admin](https://github.com/ecuci/fotobaski-api/wiki/FujiFilm-Admin)
+[FujiFilm Normal](https://github.com/ecuci/fotobaski-api/wiki/FujiFilm-User)
+[Bayi Admin](https://github.com/ecuci/fotobaski-api/wiki/Bayi-Admin)
+[Bayi Normal](https://github.com/ecuci/fotobaski-api/wiki/Bayi-Kullan%C4%B1c%C4%B1)
 
-[FujiFilm Kullanıcı](https://github.com/ecuci/fotobaski-api/wiki/FujiFilm-User)
 
 # Sipariş Süreçleri
 1. Kargo ile Teslimat
@@ -31,7 +29,7 @@ FotoBaskı projesinde 4 çeşit arkaplanı kullanacak kullanıcı tipi bulunacak
 Müşterinin sipariş verirken seçmiş olduğu ilçede bayi var mı?
 * Evet Var. O zaman sıradaki ilçede bulunan bayiye siparişi ata. (Sipariş tarihi bazında en eskide fotoğraf basmış olan bayi.)
 * Hayır Yok. İlçenin bağlı olduğu ildeki sıradaki bayiye siparişi ata.
-* Eğer ilçenin bağlı olduğu ilde bir bayi yoksa o zaman merkeze gönder.
+* Eğer ilçenin bağlı olduğu ilde bir bayi yoksa o zaman merkeze (FujiFilm Normal) gönder.
 
 # Ürün İsimlendirme Standardı
 * Ürün tipi 4mm çerçeveli seçilmişse resim adı sonuna özel bir tag ekle "Ör: CV"
@@ -40,14 +38,13 @@ Müşterinin sipariş verirken seçmiş olduğu ilçede bayi var mı?
 
 #Sipariş Süreçleri
 1. Kargo İle Teslimat
-a. Taslak
-b. Basım Bekliyor
-c. Basımda
-d. Kargolandı (Bu aşamada Müşteriye E-posta gönderimi yapılacak.)
-
+   * Taslak
+   * Basım Bekliyor
+   * Basımda
+   * Kargolandı (Bu aşamada Müşteriye E-posta gönderimi yapılacak.)
 2. Bayi İle Teslimat
-a. Taslak
-b. Basım Bekliyor
-c. Basımda
-d. Müşteri Teslim Bekliyor (Bu aşamada Müşteriye E-posta gönderimi yapılacak.)
-e. Müşteri Teslim Aldı
+   * Taslak
+   * Basım Bekliyor
+   * Basımda
+   * Müşteri Teslim Bekliyor (Bu aşamada Müşteriye E-posta gönderimi yapılacak.)
+   * Müşteri Teslim Aldı
